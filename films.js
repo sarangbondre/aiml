@@ -1,0 +1,1 @@
+window.FILMS2 = {"LA-01": [{"title": "Vectors (family drama)", "url": "/_blob/db0032ffb75ec2da6522b65433c4abed"}], "ML-01": [{"title": "What machine learning is (family drama)", "url": "/_blob/b6cc90f2e3d30372526a24acee33d2c7"}], "PY-01": [{"title": "Notebooks as the lab bench (family drama)", "url": "/_blob/b63cd1e6775d492e99ab7766298c2a96"}]};
